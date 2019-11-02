@@ -6,6 +6,7 @@ The front-end interface uses a websocket connection to communicate with the back
 
 ## Channel Subscribe
 Subscribe to a specified channel, to permit sending and recieving messages to/from other clients on the same channel.
+
 __Command__:
 ```
 ch <8-digit channel name>
@@ -23,6 +24,7 @@ Provide a channel: numerical and 8 characters long
 
 ## Ping
 Send a ping to the back-end.
+
 __Command__:
 ```
 pi
@@ -36,6 +38,7 @@ ACK
 
 ## Process Message Silently
 Process incoming JSON data without sending an updated message to clients on the same channel.
+
 __Command__:
 ```
 js si <JSON Data>
@@ -49,6 +52,7 @@ __Response__:
 
 ## Broadcast Configuration
 Broadcasts the app configuration all clients on the same channel, except the sender. The configuration can be altered by providing JSON data.
+
 __Command__:
 ```
 js bc <Optional JSON Data>
@@ -62,6 +66,7 @@ __Response__:
 
 ## Set/Get Configuration (without playlist)
 Retrieve the app configuration without the audio track playlist.
+
 __Command__:
 ```
 js <Optional JS data>
@@ -75,6 +80,7 @@ __Response__:
 
 ## Template
 Desc
+
 __Command__:
 ```
 ```
